@@ -8,11 +8,13 @@ My LeetCode problem solutions
 | ------- |
 | [0001-two-sum](https://github.com/saideepakmuvvala/LeetCode/tree/master/0001-two-sum) |
 | [1202-smallest-string-with-swaps](https://github.com/saideepakmuvvala/LeetCode/tree/master/1202-smallest-string-with-swaps) |
+| [2301-match-substring-after-replacement](https://github.com/saideepakmuvvala/LeetCode/tree/master/2301-match-substring-after-replacement) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/saideepakmuvvala/LeetCode/tree/master/0001-two-sum) |
 | [1202-smallest-string-with-swaps](https://github.com/saideepakmuvvala/LeetCode/tree/master/1202-smallest-string-with-swaps) |
+| [2301-match-substring-after-replacement](https://github.com/saideepakmuvvala/LeetCode/tree/master/2301-match-substring-after-replacement) |
 ## Math
 |  |
 | ------- |
@@ -49,6 +51,7 @@ My LeetCode problem solutions
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/saideepakmuvvala/LeetCode/tree/master/1202-smallest-string-with-swaps) |
+| [2301-match-substring-after-replacement](https://github.com/saideepakmuvvala/LeetCode/tree/master/2301-match-substring-after-replacement) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -65,4 +68,8 @@ My LeetCode problem solutions
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/saideepakmuvvala/LeetCode/tree/master/1202-smallest-string-with-swaps) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/saideepakmuvvala/LeetCode/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
