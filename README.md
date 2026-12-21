@@ -51,6 +51,7 @@ My LeetCode problem solutions
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/saideepakmuvvala/LeetCode/tree/master/1202-smallest-string-with-swaps) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/saideepakmuvvala/LeetCode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2301-match-substring-after-replacement](https://github.com/saideepakmuvvala/LeetCode/tree/master/2301-match-substring-after-replacement) |
 ## Depth-First Search
 |  |
@@ -72,4 +73,8 @@ My LeetCode problem solutions
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/saideepakmuvvala/LeetCode/tree/master/2301-match-substring-after-replacement) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/saideepakmuvvala/LeetCode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 <!---LeetCode Topics End-->
