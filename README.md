@@ -14,6 +14,7 @@ My LeetCode problem solutions
 | ------- |
 | [0001-two-sum](https://github.com/saideepakmuvvala/LeetCode/tree/master/0001-two-sum) |
 | [1202-smallest-string-with-swaps](https://github.com/saideepakmuvvala/LeetCode/tree/master/1202-smallest-string-with-swaps) |
+| [2262-total-appeal-of-a-string](https://github.com/saideepakmuvvala/LeetCode/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/saideepakmuvvala/LeetCode/tree/master/2301-match-substring-after-replacement) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/saideepakmuvvala/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Math
@@ -53,6 +54,7 @@ My LeetCode problem solutions
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/saideepakmuvvala/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/saideepakmuvvala/LeetCode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [2262-total-appeal-of-a-string](https://github.com/saideepakmuvvala/LeetCode/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/saideepakmuvvala/LeetCode/tree/master/2301-match-substring-after-replacement) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/saideepakmuvvala/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Depth-First Search
@@ -80,6 +82,7 @@ My LeetCode problem solutions
 |  |
 | ------- |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/saideepakmuvvala/LeetCode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [2262-total-appeal-of-a-string](https://github.com/saideepakmuvvala/LeetCode/tree/master/2262-total-appeal-of-a-string) |
 ## Greedy
 |  |
 | ------- |
