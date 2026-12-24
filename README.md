@@ -20,6 +20,7 @@ My LeetCode problem solutions
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/saideepakmuvvala/LeetCode/tree/master/0319-bulb-switcher) |
 | [1201-ugly-number-iii](https://github.com/saideepakmuvvala/LeetCode/tree/master/1201-ugly-number-iii) |
 ## Binary Search
 |  |
@@ -91,4 +92,8 @@ My LeetCode problem solutions
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/saideepakmuvvala/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/saideepakmuvvala/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
